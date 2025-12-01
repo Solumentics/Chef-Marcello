@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "title": "Ristorante Italiano – Chef Marcello | Yaoundé, Camerun",
+    "description": "Un ristorante italiano accogliente che offre pizze autentiche, grigliate, pasta classica, dolci italiani e un ambiente tranquillo ed elegante al Cercle Hippique, Yaoundé."
+  },
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "about": "Chi Siamo",
+    "contact": "Contatti"
+  },
+  "hero": {
+    "title": "Scopri l'Italia nel Cuore di Yaoundé",
+    "subtitle": "Pizze artigianali, grigliate italiane, pasta tradizionale — preparate dallo Chef Marcello in un ambiente accogliente al Cercle Hippique.",
+    "viewMenu": "Vedi il Menu",
+    "reserve": "Prenota / Contatti"
+  },
+  "menu": {
+    "title": "Il Nostro Menu",
+    "pizzas": "Le Pizze",
+    "pizzasClassic": "Classiche",
+    "pizzasSpecial": "Specialità",
+    "pastas": "La Pasta",
+    "pastasClassic": "Classiche",
+    "pastasSpecial": "Specialità",
+    "salads": "Insalate",
+    "antipasti": "Antipasti",
+    "grills": "Grigliate",
+    "drinks": "Bevande",
+    "drinksDesc": "Bevande analcoliche, cocktail, caffè, tè, vini, birre, liquori, succhi naturali.",
+    "viewFullMenu": "Vedi menu completo"
+  },
+  "about": {
+    "title": "Chi Siamo",
+    "text": "Da diversi anni Chef Marcello propone una cucina italiana autentica con ingredienti freschi, un servizio caloroso e un'atmosfera conviviale. Il ristorante è apprezzato per la sua tranquillità, il suo ambiente elegante, i suoi cocktail, la terrazza e l'eccellente selezione di caffè, tè e vini."
+  },
+  "services": {
+    "title": "I Nostri Servizi",
+    "terrace": "Terrazza",
+    "takeaway": "Asporto",
+    "delivery": "Consegna",
+    "seating": "Posti a sedere",
+    "wifi": "Wi-Fi gratuito",
+    "bar": "Bar",
+    "tableService": "Servizio al tavolo",
+    "parking": "Parcheggio gratuito",
+    "wheelchair": "Accessibile in sedia a rotelle",
+    "familyFriendly": "Adatto alle famiglie",
+    "kidsMenu": "Menu bambini"
+  },
+  "reviews": {
+    "title": "Recensioni"
+  },
+  "contact": {
+    "title": "Contatti",
+    "address": "Indirizzo",
+    "phone": "Telefono",
+    "hours": "Orari",
+    "hoursText": "Aperto tutti i giorni",
+    "contactUs": "Contattaci"
+  },
+  "footer": {
+    "rights": "Tutti i diritti riservati.",
+    "followUs": "Seguici"
+  }
+}

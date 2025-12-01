@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "title": "Restaurant Italien – Chef Marcello | Yaoundé, Cameroun",
+    "description": "Un restaurant italien chaleureux, offrant des pizzas authentiques, des grillades, des pâtes classiques, des desserts italiens et un cadre calme et élégant au Cercle Hippique, Yaoundé."
+  },
+  "nav": {
+    "home": "Accueil",
+    "menu": "Menu",
+    "about": "À propos",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Découvrez l'Italie au cœur de Yaoundé",
+    "subtitle": "Pizzas artisanales, grillades italiennes, pâtes traditionnelles — préparées par le Chef Marcello dans un cadre chaleureux au Cercle Hippique.",
+    "viewMenu": "Voir le Menu",
+    "reserve": "Réserver / Contact"
+  },
+  "menu": {
+    "title": "Notre Menu",
+    "pizzas": "Les Pizzas",
+    "pizzasClassic": "Classiques",
+    "pizzasSpecial": "Spécialités",
+    "pastas": "Les Pâtes",
+    "pastasClassic": "Classiques",
+    "pastasSpecial": "Spécialités",
+    "salads": "Salades",
+    "antipasti": "Antipasti",
+    "grills": "Grillades",
+    "drinks": "Boissons",
+    "drinksDesc": "Soft drinks, cocktails, café, thé, vins, bières, spiritueux, jus naturels.",
+    "viewFullMenu": "Voir la carte complète"
+  },
+  "about": {
+    "title": "À propos",
+    "text": "Chef Marcello propose depuis plusieurs années une cuisine italienne authentique avec des ingrédients frais, un service chaleureux et une ambiance conviviale. Le restaurant est apprécié pour son calme, son cadre élégant, ses cocktails, sa terrasse et son excellente sélection de cafés, thés et vins."
+  },
+  "services": {
+    "title": "Nos Services",
+    "terrace": "Terrasse",
+    "takeaway": "Vente à emporter",
+    "delivery": "Livraison",
+    "seating": "Places assises",
+    "wifi": "Wi-Fi gratuit",
+    "bar": "Bar",
+    "tableService": "Service à table",
+    "parking": "Parking gratuit",
+    "wheelchair": "Accessible fauteuil roulant",
+    "familyFriendly": "Convient aux familles",
+    "kidsMenu": "Menu enfant"
+  },
+  "reviews": {
+    "title": "Avis Clients"
+  },
+  "contact": {
+    "title": "Contact",
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "hours": "Horaires",
+    "hoursText": "Ouvert tous les jours",
+    "contactUs": "Nous Contacter"
+  },
+  "footer": {
+    "rights": "Tous droits réservés.",
+    "followUs": "Suivez-nous"
+  }
+}

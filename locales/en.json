@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "title": "Italian Restaurant – Chef Marcello | Yaoundé, Cameroon",
+    "description": "A warm Italian restaurant offering authentic pizzas, grills, classic pastas, Italian desserts, and a calm, elegant setting at Cercle Hippique, Yaoundé."
+  },
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Discover Italy in the Heart of Yaoundé",
+    "subtitle": "Artisanal pizzas, Italian grills, traditional pasta — prepared by Chef Marcello in a warm setting at Cercle Hippique.",
+    "viewMenu": "View Menu",
+    "reserve": "Reserve / Contact"
+  },
+  "menu": {
+    "title": "Our Menu",
+    "pizzas": "Pizzas",
+    "pizzasClassic": "Classics",
+    "pizzasSpecial": "Specialties",
+    "pastas": "Pastas",
+    "pastasClassic": "Classics",
+    "pastasSpecial": "Specialties",
+    "salads": "Salads",
+    "antipasti": "Antipasti",
+    "grills": "Grills",
+    "drinks": "Beverages",
+    "drinksDesc": "Soft drinks, cocktails, coffee, tea, wines, beers, spirits, fresh juices.",
+    "viewFullMenu": "View full menu"
+  },
+  "about": {
+    "title": "About Us",
+    "text": "Chef Marcello has been offering authentic Italian cuisine for several years with fresh ingredients, warm service, and a friendly atmosphere. The restaurant is appreciated for its tranquility, elegant setting, cocktails, terrace, and excellent selection of coffees, teas, and wines."
+  },
+  "services": {
+    "title": "Our Services",
+    "terrace": "Terrace",
+    "takeaway": "Takeaway",
+    "delivery": "Delivery",
+    "seating": "Indoor Seating",
+    "wifi": "Free Wi-Fi",
+    "bar": "Bar",
+    "tableService": "Table Service",
+    "parking": "Free Parking",
+    "wheelchair": "Wheelchair Accessible",
+    "familyFriendly": "Family Friendly",
+    "kidsMenu": "Kids Menu"
+  },
+  "reviews": {
+    "title": "Customer Reviews"
+  },
+  "contact": {
+    "title": "Contact",
+    "address": "Address",
+    "phone": "Phone",
+    "hours": "Hours",
+    "hoursText": "Open every day",
+    "contactUs": "Contact Us"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "followUs": "Follow us"
+  }
+}
